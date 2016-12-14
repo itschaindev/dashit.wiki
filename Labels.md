@@ -13,4 +13,4 @@ All other labels mentioned below should be used as per requirement to categorize
  - **duplicate** : Assigned by the person to whom the issue was assigned. In case he/she finds the new issue similar      to old one. Reference the old issue and then close the issue.
  - **help wanted** : Trying to implement a new feature or solving a bug on your own and need help
  - **invalid** : Assigned by the person  to whom the issue was assigned if the issue is out of context.
- - **won't fix** : Assigned by the person  to whom the issue was assigned if it is not possible to solve the issue in scope of the application OR the issue is ridiculous! ;)
+ - **won't fix** : Assigned by the person  to whom the issue was assigned if it is not possible to solve the issue in scope of the application OR the issue is ridiculous! 🎱 ;)
